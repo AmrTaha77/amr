@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>استوديو التصوير - الرئيسية</title>
+  <style>
+    :root{--card-bg: rgba(255,255,255,0.95);--accent:#111827}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma, Arial, sans-serif;background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url('https://images.unsplash.com/photo-1504198458649-3128b932f49b?auto=compress&cs=tinysrgb&dpr=2&w=1600');background-size:cover;background-position:center;color:white}
+    header,footer{background:rgba(0,0,0,0.6);padding:14px 20px;text-align:center}
+    nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:600}
+    main{padding:60px 20px;text-align:center}
+    .hero{max-width:1000px;margin:0 auto;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.25));padding:28px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.4)}
+    h1{margin:0 0 8px;font-size:34px}
+    p.lead{margin:0 0 18px;opacity:0.95}
+    .buttons{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+    .btn{width:190px;background:var(--card-bg);color:var(--accent);text-decoration:none;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,0.25);transition:transform .18s}
+    .btn:hover{transform:translateY(-6px)}
+    .btn img{width:100%;height:110px;object-fit:cover;display:block}
+    .btn span{padding:10px;font-weight:700}
+    @media(max-width:520px){.btn{width:140px}.hero{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="portfolio.html">معرض الأعمال</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+   
+      <h1>استوديو التصوير الاحترافي</h1>
+      <p class="lead">نلتقط لحظاتك بأفضل إضاءة وإحساس — خدمات تصوير شخصية، زفاف، ومناظر طبيعية.</p>
+
+      <div class="buttons">
+        <a class="btn" href="portfolio.html">
+          <img src="https://images.unsplash.com/photo-1496284045406-d3e0b918d5a6?auto=compress&cs=tinysrgb&dpr=2&w=800" alt="معرض">
+          <span>شاهد الأعمال</span>
+        </a>
+
+        <a class="btn" href="contact.html">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=compress&cs=tinysrgb&dpr=2&w=800" alt="اتصال">
+          <span>احجز جلسة</span>
+        </a>
+
+        <a class="btn" href="index.html">
+          <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=compress&cs=tinysrgb&dpr=2&w=800" alt="تعرف علينا">
+          <span>عن الاستوديو</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+ 
+</body>
+</html>
